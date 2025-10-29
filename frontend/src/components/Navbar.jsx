@@ -6,7 +6,7 @@ export default function Navbar() {
       <h1 className="text-2xl font-bold">SmartFuture</h1>
       <div className="space-x-4">
         <Link to="/" className="hover:text-gray-200 transition">Home</Link>
-        <Link to="/advisor" className="hover:text-gray-200 transition">Academic Advisor</Link>
+        <Link to="/advisor" className="hover:text-gray-200 transition">Academic Advisorr</Link>
       </div>
     </nav>
   );
